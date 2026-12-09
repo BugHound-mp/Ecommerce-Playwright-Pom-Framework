@@ -5,9 +5,8 @@
   "main": "index.js",
   "scripts": {
     "regression": "npx playwright test --grep @regression",
-   "sanity": "npx playwright test --grep @sanity",
-   "datadriven": "npx playwright test --grep @datadriven"
-
+    "sanity": "npx playwright test --grep @sanity",
+    "datadriven": "npx playwright test --grep @datadriven"
   },
   "keywords": [],
   "author": "",

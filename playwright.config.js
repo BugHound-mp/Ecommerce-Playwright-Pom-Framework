@@ -21,7 +21,7 @@ const config = ({
       name: 'chrome',
       use: {
         browserName: 'chromium',
-        headless: false,
+        headless:process.env.Cl?true: false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
@@ -43,7 +43,7 @@ const config = ({
       use: {
         browserName: 'chromium',
         channel: 'msedge',
-        headless: false,
+        headless:process.env.Cl?true: false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
@@ -54,7 +54,7 @@ const config = ({
       name: 'safari',
       use: {
         browserName: 'webkit',
-        headless: false,
+        headless:process.env.Cl?true :false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
