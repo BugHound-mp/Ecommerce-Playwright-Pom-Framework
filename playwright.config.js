@@ -22,6 +22,7 @@ const config = ({
       use: {
         browserName: 'chromium',
         headless:process.env.Cl?true: false,
+        headless:process.env.CI? true :false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
@@ -32,7 +33,7 @@ const config = ({
       name: 'firefox',
       use: {
         browserName: 'firefox',
-        headless: false,
+        headless:process.env.CI? true: false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
@@ -44,6 +45,7 @@ const config = ({
         browserName: 'chromium',
         channel: 'msedge',
         headless:process.env.Cl?true: false,
+        headless:process.env.CI? true: false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
@@ -55,6 +57,7 @@ const config = ({
       use: {
         browserName: 'webkit',
         headless:process.env.Cl?true :false,
+        headless:process.env.CI? true: false,
         screenshot: 'only-on-failure', // on, off, only-on-failure
         video: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
         trace: 'retain-on-failure', // on, off, retain-on-failure, on-first-retry
